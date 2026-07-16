@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "personal-website",
+    "title": "個人ウェブサイト",
+    "description": "今あなたが見ているこのサイトです。Next.js、Tailwind CSS、ブログ投稿用のMarkdownファイルで構築し、GitHubへのプッシュのたびにVercelへ自動デプロイされています。",
+    "category": "ウェブアプリ",
+    "techStack": ["Next.js", "Tailwind CSS", "React", "Markdown"],
+    "githubUrl": "https://github.com/your-username/simple-personal-website",
+    "demoUrl": "",
+    "featured": true
+  },
+  {
+    "slug": "weather-dashboard",
+    "title": "天気ダッシュボード",
+    "description": "公開APIから現在の天気情報を取得し、すっきりとしたインターフェースで表示するシンプルな天気アプリです。fetchとasync/awaitを使った最初のプロジェクトです。",
+    "category": "ウェブアプリ",
+    "techStack": ["HTML", "CSS", "JavaScript", "Fetch API"],
+    "githubUrl": "https://github.com/your-username/weather-dashboard",
+    "demoUrl": "",
+    "featured": true
+  },
+  {
+    "slug": "task-list",
+    "title": "タスクリスト",
+    "description": "localStorageにアイテムを保存してページをリロードしても残るToDoリストアプリです。DOM操作の練習としてバニラJavaScriptで構築しました。",
+    "category": "ウェブアプリ",
+    "techStack": ["HTML", "CSS", "JavaScript", "localStorage"],
+    "githubUrl": "https://github.com/your-username/task-list",
+    "demoUrl": "",
+    "featured": false
+  }
+]
